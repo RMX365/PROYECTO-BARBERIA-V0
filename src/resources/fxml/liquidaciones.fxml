@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LiquidacionesController" spacing="10" styleClass="panel-contenido">
+    <Button text="Actualizar" onAction="#actualizar"/>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    <FlowPane hgap="8" vgap="8">
+        <ComboBox fx:id="barbero" promptText="Barbero"/>
+        <DatePicker fx:id="fecha"/>
+        <Label text="Porcentaje"/>
+        <TextField fx:id="porcentaje" text="50" prefWidth="85"/>
+        <Button text="Liquidar día" onAction="#liquidar"/>
+    </FlowPane>
+    <Label text="Liquide al final del día. Solo servicios pagados, sin ventas de productos." wrapText="true"/>
+</VBox>

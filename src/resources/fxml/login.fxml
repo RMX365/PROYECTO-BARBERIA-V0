@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
+    <VBox spacing="12" maxWidth="380" maxHeight="-2" alignment="CENTER" styleClass="login-card">
+        <Label text="SISTEMA BARBERÍA" styleClass="login-title"/>
+        <Label fx:id="estado" wrapText="true"/>
+        <TextField fx:id="nombre" promptText="Usuario"/>
+        <PasswordField fx:id="clave" promptText="Contraseña (mínimo 8 caracteres)" onAction="#ingresar"/>
+        <Button fx:id="iniciar" text="Iniciar sesión" onAction="#ingresar"/>
+        <Button fx:id="crear" text="Crear primer administrador" onAction="#crearAdmin"/>
+        <Button text="Verificar conexión" onAction="#actualizar"/>
+    </VBox>
+</StackPane>

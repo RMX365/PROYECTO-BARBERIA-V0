@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CierreCajaController" spacing="10" styleClass="panel-contenido">
+    <FlowPane hgap="8" vgap="8">
+        <Label text="Fecha"/>
+        <DatePicker fx:id="fecha" onAction="#actualizar"/>
+        <Button text="Actualizar" onAction="#actualizar"/>
+        <Button fx:id="cerrar" text="Cerrar caja definitivamente" onAction="#cerrarCaja"/>
+    </FlowPane>
+    <Label fx:id="estado" styleClass="seccion-titulo"/>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    <Label fx:id="totales" wrapText="true" styleClass="estado-valor"/>
+</VBox>

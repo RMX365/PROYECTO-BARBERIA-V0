@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.UsuariosController" spacing="12">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+    <Label text="Administración de cuentas" styleClass="seccion-titulo"/>
+    <HBox spacing="8">
+        <TextField fx:id="buscar" promptText="Buscar usuario" HBox.hgrow="ALWAYS"/>
+        <Button text="Actualizar" onAction="#actualizar"/>
+    </HBox>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    <FlowPane hgap="8" vgap="8">
+        <Button text="Editar nombre" onAction="#editar"/>
+        <Button text="Restablecer contraseña" onAction="#restablecer"/>
+        <Button text="Desactivar" onAction="#desactivar"/>
+        <Button text="Reactivar" onAction="#reactivar"/>
+    </FlowPane>
+    <Separator/>
+    <Label text="Crear cuenta"/>
+    <FlowPane hgap="8" vgap="8">
+        <TextField fx:id="nombre" promptText="Usuario"/>
+        <PasswordField fx:id="clave" promptText="Contraseña"/>
+        <ComboBox fx:id="rol"/>
+        <ComboBox fx:id="barbero" promptText="Barbero asociado"/>
+        <Button text="Crear usuario" onAction="#crear"/>
+    </FlowPane>
+</VBox>

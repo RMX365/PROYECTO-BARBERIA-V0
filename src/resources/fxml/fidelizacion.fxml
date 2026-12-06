@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.FidelizacionController" spacing="12">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+    <Label text="Regla de fidelización" styleClass="seccion-titulo"/>
+    <GridPane hgap="12" vgap="12" styleClass="formulario" maxWidth="520">
+        <Label text="Visitas pagadas necesarias" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="visitas" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+        <Label text="Porcentaje de descuento (1–100)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="porcentaje" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        <CheckBox fx:id="activo" text="Descuento activo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+    </GridPane>
+    <HBox spacing="8">
+        <Button text="Guardar" onAction="#guardar"/>
+        <Button text="Actualizar" onAction="#actualizar"/>
+    </HBox>
+    <Label fx:id="estado"/>
+    <Label wrapText="true" text="El descuento se aplica al cobrar, después de acumular las visitas requeridas. Cada canje reinicia el contador de elegibilidad."/>
+</VBox>

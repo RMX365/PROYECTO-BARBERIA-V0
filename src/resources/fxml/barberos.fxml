@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.BarberosController" spacing="15" styleClass="panel-contenido">
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <Button fx:id="actualizar" text="Actualizar"/>
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    </VBox>
+    <VBox spacing="10" prefWidth="310">
+        <Label text="Datos del barbero" styleClass="seccion-titulo"/>
+        <VBox fx:id="formulario"/>
+        <FlowPane hgap="8" vgap="8">
+            <Button fx:id="nuevo" text="Nuevo"/>
+            <Button fx:id="guardar" text="Guardar"/>
+        </FlowPane>
+    </VBox>
+</HBox>

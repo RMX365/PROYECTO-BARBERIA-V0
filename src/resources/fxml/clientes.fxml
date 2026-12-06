@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ClientesController" spacing="15">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <FlowPane hgap="8" vgap="8">
+            <TextField fx:id="buscar" promptText="Nombre o documento"/>
+            <Button fx:id="consultar" text="Buscar / actualizar"/>
+            <CheckBox fx:id="mostrarInactivos" text="Mostrar inactivos"/>
+        </FlowPane>
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    </VBox>
+    <VBox spacing="10" prefWidth="310" maxWidth="340">
+        <Label text="Datos del cliente" styleClass="seccion-titulo"/>
+        <VBox fx:id="formulario"/>
+        <FlowPane hgap="8" vgap="8">
+            <Button fx:id="nuevo" text="Nuevo"/>
+            <Button fx:id="guardar" text="Guardar"/>
+            <Button fx:id="desactivar" text="Desactivar"/>
+            <Button fx:id="reactivar" text="Reactivar"/>
+            <Button fx:id="historial" text="Ver historial"/>
+        </FlowPane>
+    </VBox>
+</HBox>

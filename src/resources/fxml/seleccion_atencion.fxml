@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SeleccionAtencion" spacing="8" styleClass="formulario">
+    <VBox fx:id="clientePanel"/>
+    <Label text="Barbero"/>
+    <ComboBox fx:id="barbero" maxWidth="Infinity"/>
+    <Label text="Servicios (Ctrl + clic para varios)" wrapText="true"/>
+    <ListView fx:id="items" prefHeight="160"/>
+    <Label fx:id="resumen" text="Total: S/ 0.00 · 0 min" wrapText="true"/>
+</VBox>

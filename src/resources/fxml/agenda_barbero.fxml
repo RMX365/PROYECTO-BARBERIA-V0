@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AgendaBarberoController" spacing="10" styleClass="panel-contenido">
+    <FlowPane hgap="8" vgap="8">
+        <Label text="Fecha"/>
+        <DatePicker fx:id="fecha" onAction="#actualizar"/>
+        <Button text="Actualizar" onAction="#actualizar"/>
+    </FlowPane>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+</VBox>

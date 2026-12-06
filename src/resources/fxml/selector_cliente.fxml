@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SelectorCliente" spacing="5" minWidth="0">
+    <Label fx:id="titulo" text="Cliente"/>
+    <HBox spacing="5" alignment="CENTER_LEFT">
+        <ComboBox fx:id="tipo" prefWidth="70"/>
+        <TextField fx:id="documento" promptText="DNI o CE" minWidth="0" prefWidth="115" HBox.hgrow="ALWAYS" onAction="#consultar"/>
+        <Button fx:id="buscar" text="Buscar" onAction="#consultar"/>
+    </HBox>
+    <Label fx:id="resultado" wrapText="true" maxWidth="Infinity"/>
+    <Button text="Limpiar cliente" onAction="#limpiar"/>
+</VBox>

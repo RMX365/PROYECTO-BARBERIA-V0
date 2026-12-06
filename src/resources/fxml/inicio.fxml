@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.InicioController" fitToWidth="true" fitToHeight="true">
+    <content>
+        <VBox spacing="16" styleClass="panel-contenido">
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="Resumen de la jornada" styleClass="seccion-titulo"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="actualizar" text="Actualizar"/>
+            </HBox>
+            <Label fx:id="fecha" text="Cargando información…"/>
+            <FlowPane hgap="12" vgap="12">
+                <VBox styleClass="indicador" spacing="8" prefWidth="280">
+                    <Label text="Ingresos cobrados"/>
+                    <Label fx:id="ingresos" text="—" styleClass="indicador-valor"/>
+                    <Label fx:id="detalleIngresos" wrapText="true"/>
+                </VBox>
+                <VBox styleClass="indicador" spacing="8" prefWidth="170">
+                    <Label text="Atenciones pagadas"/>
+                    <Label fx:id="atenciones" text="—" styleClass="indicador-valor"/>
+                </VBox>
+                <VBox styleClass="indicador" spacing="8" prefWidth="170">
+                    <Label text="Citas pendientes hoy"/>
+                    <Label fx:id="citas" text="—" styleClass="indicador-valor"/>
+                </VBox>
+            </FlowPane>
+            <HBox spacing="14" VBox.vgrow="ALWAYS">
+                <VBox spacing="10" HBox.hgrow="ALWAYS">
+                    <Label text="Próximas citas de hoy" styleClass="seccion-titulo"/>
+                    <TableView fx:id="tabla" prefHeight="260" VBox.vgrow="ALWAYS"/>
+                </VBox>
+                <VBox spacing="9" styleClass="indicador" prefWidth="210">
+                    <Label text="Estado operativo" styleClass="seccion-titulo"/>
+                    <Label text="Caja"/>
+                    <Label fx:id="caja" text="—" styleClass="estado-valor"/>
+                    <Separator/>
+                    <Label text="Stock mínimo"/>
+                    <Label fx:id="stock" text="—" styleClass="estado-valor"/>
+                    <Separator/>
+                    <Label text="Barberos activos"/>
+                    <Label fx:id="barberos" text="—" styleClass="estado-valor"/>
+                    <Separator/>
+                    <Label text="Liquidaciones pendientes"/>
+                    <Label fx:id="liquidaciones" text="—" styleClass="estado-valor"/>
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

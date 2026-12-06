@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ReportesController" spacing="10" styleClass="panel-contenido">
+    <FlowPane hgap="8" vgap="8">
+        <Label text="Desde"/>
+        <DatePicker fx:id="inicio"/>
+        <Label text="Hasta"/>
+        <DatePicker fx:id="fin"/>
+        <CheckBox fx:id="mensual" text="Agrupar por mes"/>
+        <Button text="Consultar" onAction="#consultar"/>
+    </FlowPane>
+    <Label fx:id="rango" wrapText="true"/>
+    <Label text="Ingresos cobrados" styleClass="seccion-titulo"/>
+    <TableView fx:id="ingresos" VBox.vgrow="ALWAYS"/>
+    <Button text="Exportar ingresos CSV" onAction="#exportarIngresos"/>
+    <Label text="Servicios más solicitados (atenciones pagadas)" styleClass="seccion-titulo" wrapText="true"/>
+    <TableView fx:id="servicios" VBox.vgrow="ALWAYS"/>
+    <Button text="Exportar servicios CSV" onAction="#exportarServicios"/>
+</VBox>

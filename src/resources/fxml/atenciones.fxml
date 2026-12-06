@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AtencionesController" spacing="15" styleClass="panel-contenido">
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <FlowPane hgap="8" vgap="8">
+            <Button text="Actualizar" onAction="#actualizar"/>
+            <CheckBox fx:id="historial" text="Historial del cliente seleccionado"/>
+        </FlowPane>
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+        <Label fx:id="avisoPago" wrapText="true"/>
+        <FlowPane hgap="8" vgap="8">
+            <ComboBox fx:id="metodo" promptText="Método de pago"/>
+            <CheckBox fx:id="descuento" text="Aplicar descuento"/>
+            <Button text="Registrar pago" onAction="#pagar"/>
+            <Button text="Ticket" onAction="#ticket"/>
+            <Button text="Cambiar barbero" onAction="#cambiarBarbero"/>
+        </FlowPane>
+    </VBox>
+    <VBox spacing="10" prefWidth="300">
+        <VBox fx:id="formulario"/>
+        <Button text="Registrar sin cita" onAction="#registrar"/>
+        <Label fx:id="aviso" wrapText="true"/>
+    </VBox>
+</HBox>

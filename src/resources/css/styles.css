@@ -1,0 +1,31 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 13px; -fx-background-color: #f1f5f9; -fx-accent: #176b79; -fx-focus-color: #176b79; -fx-faint-focus-color: #176b7922; }
+.encabezado { -fx-background-color: #142437; -fx-padding: 16 24; }
+.titulo { -fx-text-fill: white; -fx-font-size: 23px; -fx-font-weight: bold; }
+.subtitulo { -fx-text-fill: #c8d6e5; }
+.button { -fx-background-color: #285a78; -fx-text-fill: white; -fx-background-radius: 6; -fx-padding: 8 14; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #346f91; }
+.button:disabled { -fx-opacity: .55; }
+.table-view { -fx-background-color: white; -fx-border-color: #dbe3ec; -fx-border-radius: 6; -fx-background-radius: 6; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #e8eef5; -fx-size: 36; }
+.table-view .column-header .label { -fx-text-fill: #24394e; -fx-font-weight: bold; }
+.table-row-cell { -fx-cell-size: 32px; -fx-background-color: white; }
+.table-row-cell:odd { -fx-background-color: #f8fafc; }
+.table-row-cell:selected { -fx-background-color: #285a78; }
+.text-field, .combo-box, .date-picker { -fx-background-radius: 5; -fx-border-radius: 5; }
+.formulario { -fx-padding: 15; -fx-background-color: white; -fx-background-radius: 8; -fx-border-color: #dbe3ec; -fx-border-radius: 8; }
+.login-card { -fx-background-color: white; -fx-padding: 28; -fx-background-radius: 12; -fx-border-color: #dbe3ec; -fx-border-radius: 12; }
+.login-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #142437; }
+.menu-lateral { -fx-background-color: #142437; -fx-padding: 18 12; }
+.menu-scroll, .menu-scroll > .viewport { -fx-background-color: transparent; }
+.menu-boton { -fx-background-color: transparent; -fx-text-fill: #dce7f1; -fx-alignment: CENTER_LEFT; -fx-padding: 10 12; -fx-background-radius: 6; }
+.menu-boton:hover, .menu-boton:selected { -fx-background-color: #285a78; -fx-text-fill: white; }
+.barra-superior { -fx-background-color: white; -fx-padding: 16 20; -fx-border-color: transparent transparent #dbe3ec transparent; }
+.seccion-titulo { -fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #142437; }
+.panel-contenido { -fx-padding: 20; -fx-background-color: #f1f5f9; }
+.indicador { -fx-padding: 16; -fx-background-color: white; -fx-background-radius: 9; -fx-border-radius: 9; -fx-border-color: #dbe3ec; }
+.indicador-valor { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #142437; }
+.estado-valor { -fx-font-weight: bold; -fx-text-fill: #285a78; }
+.aviso-carga { -fx-background-color: white; -fx-padding: 12; -fx-background-radius: 8; -fx-border-color: #dbe3ec; -fx-border-radius: 8; }
+.button:focused { -fx-border-color: #176b79; -fx-border-radius: 6; }
+.table-cell { -fx-padding: 6 8; }
+.table-view .placeholder .label { -fx-text-fill: #64748b; }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SelectorProducto" spacing="5" minWidth="0">
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <TextField fx:id="texto" promptText="Buscar marca, producto o contenido (ej. Bandido 150 ml)" minWidth="0" HBox.hgrow="ALWAYS" onAction="#consultar"/>
+        <Button text="Buscar" onAction="#consultar"/><Button text="Limpiar" onAction="#limpiar"/>
+    </HBox>
+    <ListView fx:id="resultados" prefHeight="94" minHeight="65"/>
+    <Label fx:id="aviso" text="Escriba al menos dos caracteres." wrapText="true"/>
+</VBox>

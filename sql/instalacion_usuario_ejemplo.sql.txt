@@ -1,0 +1,13 @@
+-- Solo instalación nueva; ejecutar como administrador de SQL Server.
+-- Sustituya la contraseña de ejemplo por una propia antes de ejecutar.
+-- Si el login ya existe, no vuelva a crearlo.
+USE master;
+GO
+CREATE LOGIN [user_365] WITH PASSWORD = 'SustituirPorClaveSegura', DEFAULT_DATABASE = [BarberiaDB], CHECK_POLICY = ON;
+GO
+USE BarberiaDB;
+GO
+CREATE USER [user_365] FOR LOGIN [user_365];
+ALTER ROLE db_datareader ADD MEMBER [user_365];
+ALTER ROLE db_datawriter ADD MEMBER [user_365];
+GO

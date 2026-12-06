@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CitasController" spacing="15" styleClass="panel-contenido">
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <FlowPane hgap="8" vgap="8">
+            <Label text="Fecha"/>
+            <DatePicker fx:id="fecha"/>
+            <Button text="Actualizar" onAction="#actualizar"/>
+            <CheckBox fx:id="filtro" text="Solo barbero seleccionado"/>
+        </FlowPane>
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+        <FlowPane hgap="8" vgap="8">
+            <Button text="Atender" onAction="#atender"/>
+            <Button text="Inasistencia" onAction="#falta"/>
+            <Button text="Cancelar cita" onAction="#cancelar"/>
+            <Button text="Reprogramar" onAction="#reprogramar"/>
+        </FlowPane>
+    </VBox>
+    <VBox spacing="10" prefWidth="300">
+        <VBox fx:id="formulario"/>
+        <Button text="Ver horarios" onAction="#disponibles"/>
+        <ComboBox fx:id="hora" promptText="Horario"/>
+        <Button text="Agendar" onAction="#agendar"/>
+    </VBox>
+</HBox>

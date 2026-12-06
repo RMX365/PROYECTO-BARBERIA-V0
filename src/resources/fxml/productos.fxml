@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ProductosController" spacing="10" >
+    <ScrollPane fitToWidth="true" fitToHeight="true" VBox.vgrow="ALWAYS">
+        <content><VBox spacing="10" styleClass="panel-contenido">
+    <FlowPane hgap="8" vgap="8" alignment="CENTER_LEFT">
+        <TextField fx:id="buscar" promptText="Marca, producto o presentación" prefWidth="280" onAction="#actualizar"/>
+        <Button text="Buscar / actualizar" onAction="#actualizar"/>
+        <CheckBox fx:id="mostrarInactivos" text="Mostrar inactivos" onAction="#actualizar"/>
+    </FlowPane>
+    <TableView fx:id="tabla" minHeight="100" VBox.vgrow="ALWAYS"/>
+    <Label fx:id="titulo" text="Registrar producto" styleClass="seccion-titulo"/>
+    <FlowPane hgap="8" vgap="8" alignment="CENTER_LEFT">
+        <Label text="Marca"/><TextField fx:id="marca" promptText="Opcional" prefWidth="155"/>
+        <Label text="Producto"/><TextField fx:id="nombre" prefWidth="220"/>
+        <Label text="Contenido"/><TextField fx:id="contenido" promptText="Ej. 150" prefWidth="85"/>
+        <ComboBox fx:id="unidad" promptText="Unidad" prefWidth="90"/>
+        <Button text="Sin presentación" onAction="#sinPresentacion"/>
+    </FlowPane>
+    <FlowPane hgap="8" vgap="8" alignment="CENTER_LEFT">
+        <Label text="Tipo"/><ComboBox fx:id="tipo"/>
+        <Label text="Precio S/"/><TextField fx:id="precio" text="0" prefWidth="85"/>
+        <Label text="Stock (envases)"/><TextField fx:id="stock" text="0" prefWidth="65"/>
+        <Label text="Stock mínimo"/><TextField fx:id="minimo" text="0" prefWidth="65"/>
+    </FlowPane>
+    <Label text="Al editar, el stock se modifica únicamente mediante movimientos. El tipo de producto permanece fijo." wrapText="true"/>
+    <FlowPane hgap="8" vgap="8">
+        <Button text="Nuevo" onAction="#nuevo"/><Button text="Guardar" onAction="#guardar"/>
+        <Button fx:id="desactivar" text="Desactivar" onAction="#desactivar"/><Button fx:id="reactivar" text="Reactivar" onAction="#reactivar"/>
+    </FlowPane>
+    <Separator/>
+    <FlowPane hgap="8" vgap="8" alignment="CENTER_LEFT">
+        <Label text="Cantidad de envases"/><TextField fx:id="cantidad" text="1" prefWidth="75"/>
+        <Button fx:id="entrada" text="Entrada de stock" onAction="#entrada"/>
+        <Button fx:id="consumo" text="Consumir insumo" onAction="#consumo"/>
+    </FlowPane>
+        </VBox></content>
+    </ScrollPane>
+</VBox>

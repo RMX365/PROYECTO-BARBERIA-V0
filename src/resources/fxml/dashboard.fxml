@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+    <left>
+        <VBox spacing="8" prefWidth="205" styleClass="menu-lateral">
+            <Label text="CAVE BARBER" styleClass="titulo"/>
+            <Label text="Sistema de gestión · V2.0" styleClass="subtitulo"/>
+            <ScrollPane fitToWidth="true" VBox.vgrow="ALWAYS" styleClass="menu-scroll">
+                <content>
+                    <VBox fx:id="menu" spacing="5"/>
+                </content>
+            </ScrollPane>
+            <Label fx:id="sesion" styleClass="subtitulo" wrapText="true"/>
+            <Button fx:id="salir" text="Cerrar sesión" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <BorderPane fx:id="contenido">
+            <top>
+                <HBox styleClass="barra-superior">
+                    <Label fx:id="modulo" styleClass="seccion-titulo"/>
+                </HBox>
+            </top>
+        </BorderPane>
+    </center>
+</BorderPane>

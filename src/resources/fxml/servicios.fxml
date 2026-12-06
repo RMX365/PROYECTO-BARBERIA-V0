@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ServiciosController" spacing="15" styleClass="panel-contenido">
+    <VBox spacing="10" HBox.hgrow="ALWAYS">
+        <FlowPane hgap="8" vgap="8">
+            <Button text="Actualizar" onAction="#actualizar"/>
+            <ComboBox fx:id="filtro" promptText="Todas las categorías"/>
+            <Button text="Quitar filtro" onAction="#quitarFiltro"/>
+        </FlowPane>
+        <CheckBox fx:id="soloActivos" text="Solo activos"/>
+        <TableView fx:id="tabla" VBox.vgrow="ALWAYS"/>
+    </VBox>
+    <VBox spacing="10" prefWidth="310">
+        <Button text="Nueva categoría" onAction="#nuevaCategoria"/>
+        <GridPane hgap="8" vgap="8" styleClass="formulario">
+            <Label text="Tipo" GridPane.rowIndex="0"/>
+            <ComboBox fx:id="tipo" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Label text="Nombre" GridPane.rowIndex="1"/>
+            <TextField fx:id="nombre" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Label text="Precio" GridPane.rowIndex="2"/>
+            <TextField fx:id="precio" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+            <Label text="Duración (min)" GridPane.rowIndex="3"/>
+            <TextField fx:id="duracion" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+            <Label text="Categoría" GridPane.rowIndex="4"/>
+            <ComboBox fx:id="categoria" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+        </GridPane>
+        <Label text="Servicios del combo"/>
+        <ListView fx:id="miembros" prefHeight="140"/>
+        <FlowPane hgap="8" vgap="8">
+            <Button text="Nuevo" onAction="#nuevo"/>
+            <Button text="Guardar" onAction="#guardar"/>
+            <Button text="Desactivar" onAction="#desactivar"/>
+        </FlowPane>
+    </VBox>
+</HBox>

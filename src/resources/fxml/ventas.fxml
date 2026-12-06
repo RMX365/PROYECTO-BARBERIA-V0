@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.VentasController" spacing="10" >
+    <ScrollPane fitToWidth="true" fitToHeight="true" VBox.vgrow="ALWAYS">
+        <content><VBox spacing="10" styleClass="panel-contenido">
+    <Button text="Actualizar" onAction="#actualizar"/>
+    <TableView fx:id="historial" minHeight="75" prefHeight="125" VBox.vgrow="ALWAYS"/>
+    <VBox fx:id="productoPanel"/>
+    <FlowPane hgap="8" vgap="8">
+        <Label text="Cantidad"/>
+        <TextField fx:id="cantidad" text="1" prefWidth="85"/>
+        <Button text="Agregar" onAction="#agregar"/>
+        <Button text="Retirar" onAction="#retirar"/>
+    </FlowPane>
+    <TableView fx:id="carrito" prefHeight="105" minHeight="70"/>
+    <Label fx:id="total" text="Total: S/ 0.00" styleClass="seccion-titulo"/>
+    <VBox fx:id="clientePanel" maxWidth="360"/>
+    <FlowPane hgap="8" vgap="8">
+        <ComboBox fx:id="metodo"/>
+        <Button text="Registrar venta" onAction="#registrar"/>
+    </FlowPane>
+        </VBox></content>
+    </ScrollPane>
+</VBox>
